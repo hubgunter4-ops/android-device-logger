@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IntentLog" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#123B43</item>
+        <item name="colorPrimaryDark">#0D2E35</item>
+        <item name="colorAccent">#16866F</item>
+    </style>
+</resources>
